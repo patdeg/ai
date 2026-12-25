@@ -263,7 +263,7 @@ function state(e) {
   const month = d => { const [y, m] = d.split('-'); return new Date(+y, m - 1).toLocaleString('en-US', {month: 'long'}) + ' ' + y; };
   const when = low(e.when), runs = e.status === 'resting' ? '' : ': ' + (when.startsWith('when ') ? 'runs ' : '') + when;
   const built = (e.dateEstimated ? 'about ' : '') + month(e.firstDate);
-  return `${STA.get(e.status).label}${runs}. ` + (e.ideaDate ? `First tried in ${month(e.ideaDate)}; this version since ${built}.` : `First built in ${built}.`);
+  return `${STA.get(e.status).label}${runs}. ` + `First built in ${e.ideaDate ? month(e.ideaDate) : built}.`;
 }
 
 function entryView(by, g, e) {
