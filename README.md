@@ -1,10 +1,10 @@
 # AI agents and their limits
 
-This page describes agents, pipelines and small tools that I built around AI models. For each one it says what it does, what the model decides, what ordinary code decides, and what stops it when it goes wrong.
+This page is about the agents, pipelines, and small tools I built around AI models. For each one, I say what it does, what the model decides, what the regular code decides, and what stops it when something goes wrong.
 
 Live page: https://patdeg.github.io/ai/
 
-59 items: 13 agents, 30 pipelines, 14 tools and 2 sets of example code. This is a selection. I leave out work that is private, work about other people, and work that is not released.
+59 items: 13 agents, 30 pipelines, 14 tools and 2 sets of example code. This is only a selection. I leave out private work, work about other people, and work that has not been released.
 
 - A daily podcast, made and checked by models (12)
 - Books, audio and video (11)
@@ -15,4 +15,4 @@ Live page: https://patdeg.github.io/ai/
 
 My own projects, some of them under Blue Fermion Labs, my private LLC. None of this is my employer's work.
 
-Page text and code were drafted by an AI assistant and checked by Patrick. AI can make mistakes. [Report a mistake](https://github.com/patdeg/ai/issues).
+An AI assistant drafted the page text and the code. Patrick checked it. AI can make mistakes. [Report a mistake](https://github.com/patdeg/ai/issues).
